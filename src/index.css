@@ -1,0 +1,35 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Roboto:wght@400;500;600;700&display=swap');
+
+:root {
+  color-scheme: light;
+  background-color: #dbeafe;
+  color: #334155;
+  font-family: 'Roboto', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #dbeafe 0%, #ffffff 100%);
+  font-family: 'Roboto', sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.error-message {
+  color: #dc2626;
+  margin: -12px 0 16px;
+  font-size: 13px;
+}

@@ -1,0 +1,117 @@
+﻿.travel-app {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(180deg, #dbeafe 0%, #ffffff 100%);
+}
+
+.sidebar {
+  width: 320px;
+  background-color: #304766;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.logo {
+  font-size: 44px;
+  line-height: 1.05;
+  margin: 0;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.logout-btn {
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 12px 16px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.steps-container {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.step-item {
+  background-color: #3b82f6;
+  color: #ffffff;
+  padding: 16px 18px;
+  border-radius: 14px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  opacity: 0.7;
+}
+
+.step-item.active-step {
+  background-color: #2563eb;
+  opacity: 1;
+}
+
+.step-item.completed-step {
+  background-color: #1e40af;
+  opacity: 1;
+}
+
+.step-item span {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.step-item.completed-step span {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+.step-item p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.main-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.form-card,
+.success-card {
+  width: 100%;
+  max-width: 520px;
+}
+
+@media (max-width: 900px) {
+  .travel-app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 30px 24px;
+  }
+
+  .main-section {
+    padding: 24px;
+  }
+}

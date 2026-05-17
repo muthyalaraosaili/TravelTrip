@@ -1,0 +1,51 @@
+.success-container {
+  width: 100%;
+  max-width: 480px;
+  background-color: #ffffff;
+  padding: 48px 40px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.success-img {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 28px;
+  object-fit: contain;
+}
+
+.success-heading {
+  color: #1e293b;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+}
+
+.success-text {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.book-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.book-btn:hover {
+  background-color: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.book-btn:active {
+  background-color: #1e40af;
+}
