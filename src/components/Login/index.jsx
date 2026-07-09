@@ -10,16 +10,15 @@ const Login = ({onLogin}) => {
     e.preventDefault()
 
     if (username === '') {
-      setError('Enter username')
+      setError('Please enter username')
       return
     }
 
     if (password === '') {
-      setError('Enter password')
+      setError('Please enter password')
       return
     }
 
-    // sample login validation
     if (username === 'muthyalarao' && password === '12345') {
       setError('')
       onLogin()
@@ -29,35 +28,56 @@ const Login = ({onLogin}) => {
   }
 
   return (
-    <div className='login-container'>
-      <form className='login-card' onSubmit={submitForm}>
-        <h1 className='login-heading'>Travel Trip</h1>
+    <div className="login-container">
+      <form className="login-card" onSubmit={submitForm}>
+        <h1 className="login-heading">Travel Trip</h1>
 
-        <p className='login-text'>Login to continue</p>
+        <p className="login-text">Login to continue</p>
 
-        <label>Username</label>
+        {/* Demo Credentials */}
+        <div className="demo-credentials">
+          <h3>Demo Credentials</h3>
+
+          <div className="credential-row">
+            <span className="credential-label">Username:</span>
+            <span className="credential-value">muthyalarao</span>
+          </div>
+
+          <div className="credential-row">
+            <span className="credential-label">Password:</span>
+            <span className="credential-value">12345</span>
+          </div>
+        </div>
+
+        <label htmlFor="username" className="login-label">
+          Username
+        </label>
 
         <input
-          type='text'
-          className='login-input'
-          placeholder='Enter username'
+          id="username"
+          type="text"
+          className="login-input"
+          placeholder="Enter username"
           value={username}
           onChange={e => setUsername(e.target.value)}
         />
 
-        <label>Password</label>
+        <label htmlFor="password" className="login-label">
+          Password
+        </label>
 
         <input
-          type='password'
-          className='login-input'
-          placeholder='Enter password'
+          id="password"
+          type="password"
+          className="login-input"
+          placeholder="Enter password"
           value={password}
           onChange={e => setPassword(e.target.value)}
         />
 
-        {error && <p className='login-error'>{error}</p>}
+        {error && <p className="login-error">{error}</p>}
 
-        <button type='submit' className='login-btn'>
+        <button type="submit" className="login-btn">
           Login
         </button>
       </form>
